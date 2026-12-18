@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Marwan Radwa//Engagement//AR
+BEGIN:VEVENT
+UID:marwan-radwa-20261225@invite.local
+DTSTAMP:20261217T100000Z
+DTSTART:20261225T163000Z
+SUMMARY:خطوبة مروان ورضوى
+LOCATION:شارع محمد إمام، المنيب، الجيزة
+END:VEVENT
+END:VCALENDAR
